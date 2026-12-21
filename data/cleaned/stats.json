@@ -1,23 +1,23 @@
 {
-  "total_records": 15847,
-  "creole_ht": 10462,
-  "creole_mix": 5334,
-  "french": 51,
-  "total_mb": 14.75,
+  "total_records": 15200,
+  "creole_ht": 10075,
+  "creole_mix": 5102,
+  "french": 23,
+  "total_mb": 11.89,
   "unique_domains": 0,
   "top_domains": {},
   "by_category": {
     "wiki": 8714,
     "web": 4998,
-    "news": 1408,
+    "news": 761,
     "encyclopedie": 672,
     "fraz": 55
   },
   "by_language": {
-    "ht": 10462,
-    "ht_fr_mix": 5334,
-    "fr": 51
+    "ht": 10075,
+    "ht_fr_mix": 5102,
+    "fr": 23
   },
-  "avg_creole_score": 0.3535,
-  "generated_at": "2026-12-17T09:26:17.664885"
+  "avg_creole_score": 0.3663,
+  "generated_at": "2026-12-21T09:12:39.861000"
 }
